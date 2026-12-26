@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>A rose for you</title>
-<meta name="claude:search" content="A romantic 3D rose that blooms as petals fall around it, with a tag reading For you and I love you in many languages written on the petals. You can zoom in, turn it, change the colour and replay the bloom.">
+<meta name="claude:search" content="A romantic 3D rose that blooms as petals fall around it, with a tag reading For you and I love you in many languages written on the petals. You can zoom in and turn it.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans&family=Noto+Sans+Devanagari&family=Noto+Sans+Oriya&family=Noto+Sans+Telugu&family=Noto+Sans+Tamil&family=Noto+Sans+Bengali&family=Noto+Sans+Gujarati&family=Noto+Sans+Kannada&family=Noto+Sans+Malayalam&family=Noto+Sans+Gurmukhi&family=Noto+Sans+Arabic&family=Noto+Sans+Hebrew&family=Noto+Sans+Thai&family=Noto+Sans+Ethiopic&family=Noto+Sans+Georgian&family=Noto+Sans+Armenian&family=Noto+Sans+Sinhala&family=Noto+Sans+Khmer&family=Noto+Sans+Lao&family=Noto+Sans+Myanmar&family=Noto+Sans+Thaana&family=Noto+Sans+JP&family=Noto+Sans+KR&family=Noto+Sans+SC&family=Noto+Sans+TC&display=swap">
 <style>
 :root{--bg:#fbf4f6;--ink:#2a1420;--line:#d9bcc7;box-sizing:border-box;color-scheme:light;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
@@ -24,13 +24,13 @@ h1{margin:0;padding:12px 8px 0;text-align:center;font:italic 400 26px Georgia,se
 </style>
 </head>
 <body>
-<h1>This rose is only for you</h1>
+<!-- <h1>This rose is only for you</h1> -->
 <canvas aria-label="A 3D rose blooming. Scroll or pinch to zoom, drag to turn."></canvas>
-<p style="margin:0;padding:8px;text-align:center">Scroll or pinch to zoom into the petals. Drag to turn.</p>
-<nav>
+<!-- <p style="margin:0;padding:8px;text-align:center">Scroll or pinch to zoom into the petals. Drag to turn.</p> -->
+<!-- <nav>
   <label>Petal colour <input id="hue" type="range" min="0" max="360" value="343"></label>
   <button id="again">Bloom again</button>
-</nav>
+</nav> -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 const LOVE = `I love you|मैं तुमसे प्यार करता हूँ|ମୁଁ ତୁମକୁ ଭଲ ପାଏ|నేను నిన్ను ప్రేమిస్తున్నాను|நான் உன்னை காதலிக்கிறேன்|আমি তোমাকে ভালোবাসি|माझं तुझ्यावर प्रेम आहे|હું તને પ્રેમ કરું છું|ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ|ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു|ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ|میں تم سے پیار کرتا ہوں|म तिमीलाई माया गर्छु|मम त्वयि स्नेहः|مون کي توسان پيار آهي|මම ඔයාට ආදරෙයි|মই তোমাক ভাল পাওঁ|हांव तुजो मोग करतां|زه تا سره مینه لرم|دوستت دارم|Te amo|Je t’aime|Ich liebe dich|Ti amo|Eu te amo|Я тебя люблю|愛してる|사랑해|我爱你|我愛你|我中意你|أحبك|אני אוהב אותך|Seni seviyorum|Σ’ αγαπώ|ฉันรักเธอ|Anh yêu em|Aku cinta kamu|Saya cintakan awak|Mahal kita|Gihigugma ko ikaw|Aku tresna kowe|Abdi bogoh ka anjeun|Nakupenda|እወድሃለሁ|የፍቅረኪ እየ|Ngiyakuthanda|Ndiyakuthanda|Ek het jou lief|Ke a go rata|Ke a u rata|Ndinokuda|Ndimakukonda|Ndagukunda|Nkwagala|Mo nífẹ̀ẹ́ rẹ|Ahụrụ m gị n’anya|Ina son ki|Waan ku jeclahay|Tiako ianao|Mi amas vin|Te amo ex toto corde|Ik hou van jou|Ik hâld fan dy|Jeg elsker dig|Jeg elsker deg|Jag älskar dig|Ég elska þig|Eg elski teg|Minä rakastan sinua|Ma armastan sind|Es tevi mīlu|Aš tave myliu|Kocham cię|Miluji tě|Ľúbim ťa|Ljubim te|Volim te|Волим те|Те сакам|Обичам те|Я тебе кохаю|Я цябе кахаю|Te iubesc|Szeretlek|Të dua|Maite zaitut|T’estimo|Quérote|Tá grá agam duit|Tha gaol agam ort|Rwy’n dy garu di|Da garout a ran|Inħobbok|Ech hunn dech gär|Ti vogliu bè|Ես քեզ սիրում եմ|მე შენ მიყვარხარ|Mən səni sevirəm|Мен сені жақсы көремін|Мен сени сүйөм|Men seni sevaman|Ман туро дӯст медорам|Мин һине яратам|Мин сине яратам|Би чамд хайртай|Ez ji te hez dikim|ຂ້ອຍຮັກເຈົ້າ|ខ្ញុំស្រលាញ់អ្នក|ငါမင်းကိုချစ်တယ်|އަހަރެން ލޯބިވޭ|Aloha wau iā ʻoe|Kei te aroha au ki a koe|Ou te alofa ia te oe|ʻOku ou ʻofa atu|Au domoni iko|Ua here au ia oe|Mwen renmen ou|Mi lobi yu|Rohayhu|Munay sunqu|Nimitztlazohtla|Ayóó’ánííníshní|Asavakkit`.split('|');
@@ -204,15 +204,16 @@ function drawTag() {
   g.fillText('For you ♥', 256, 100, 470); tagTex.needsUpdate = true;
 }
 let ink = '';
+const hueControl = $('hue');
 function tint() {
-  const deg = +$('hue').value, h = deg/360;
+  const deg = +(hueControl?.value ?? 343), h = deg/360;
   if (ink !== deg) { petalMat.map?.dispose(); petalMat.map = loveMap(ink = deg); petalMat.needsUpdate = true; }
   petalMat.color.set(0xffffff);
   petalMat.emissive.setHSL(h, .9, .5).convertSRGBToLinear();
   petalMat.emissiveIntensity = .1;
   hemi.groundColor.setHSL(h, .55, .22);
 }
-$('hue').onchange = tint; drawTag(); tint();
+hueControl?.addEventListener('change', tint); drawTag(); tint();
 // Repaint once the web fonts for every script have arrived
 document.querySelector('link[rel=stylesheet]').addEventListener('load', loadFonts);
 function loadFonts() {
@@ -264,7 +265,7 @@ cv.onpointermove = e => {
   }
 };
 let start = performance.now(), shown = -1;
-$('again').onclick = () => { start = performance.now(); zoom = 1; panX = panY = 0; view(); };
+$('again')?.addEventListener('click', () => { start = performance.now(); zoom = 1; panX = panY = 0; view(); });
 function resize() {
   W = cv.clientWidth; H = cv.clientHeight; renderer.setSize(W, H, false);
   camera.aspect = W/H; view();
